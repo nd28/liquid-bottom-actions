@@ -66,7 +66,7 @@ The visible controls are intrinsically sized: the navigation capsule only takes 
 
 Run `npm run dev` to explore the interactive demo. It includes Home and Detail layouts, light and dark themes, selectable navigation items, and working Compose, Back, and Send actions.
 
-[Watch the Liquid Bottom Actions walkthrough](docs/video/liquid-bottom-actions-demo.webm)
+[![Animated preview of the Liquid Bottom Actions walkthrough](docs/video/liquid-bottom-actions-preview.gif)](https://raw.githubusercontent.com/nd28/liquid-bottom-actions/main/docs/video/liquid-bottom-actions-demo.webm)
 
 ## Publish
 
